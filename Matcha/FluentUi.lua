@@ -3703,4 +3703,5 @@ function ui:CreateWindow(settings)
     return window
 end
 
+_G.FluentUi = Fluent
 return Fluent
